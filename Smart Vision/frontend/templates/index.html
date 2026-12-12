@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0E100F">
+  <title>Smart Vision Assistant</title>
+  <link rel="icon" href="{{ url_for('static', filename='assets/logo.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <a class="skip" href="#answer">Skip to answer</a>
+
+  <header class="topbar">
+    <a class="brand" href="{{ url_for('index') }}" title="About this project">
+      <img src="{{ url_for('static', filename='assets/logo.svg') }}" alt="" width="32" height="32">
+      <span class="brand-text">
+        <h1>Smart Vision Assistant</h1>
+        <span class="tagline">Scene, text and hazard help from your camera</span>
+      </span>
+    </a>
+    <ul class="status" aria-label="System status">
+      <li><span class="dot" id="dot-backend"></span>Backend <strong id="st-backend">checking…</strong></li>
+      <li><span class="dot" id="dot-camera"></span>Camera <strong id="st-camera">off</strong></li>
+      <li><span class="dot" id="dot-voice"></span>Voice <strong id="st-voice">off</strong></li>
+    </ul>
+  </header>
+
+  <p class="disclaimer" role="note">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3 2 20h20L12 3Zm0 6v5m0 3v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>{{ disclaimer }}</span>
+  </p>
+
+  <main class="layout">
+    <!-- Actions -->
+    <section class="panel actions" aria-labelledby="h-actions">
+      <h2 id="h-actions">Ask the assistant</h2>
+      <div class="big-actions">
+        <button id="btn-describe" class="btn big primary">Describe Scene <kbd>D</kbd></button>
+        <button id="btn-read" class="btn big primary">Read Text <kbd>R</kbd></button>
+        <button id="btn-hazards" class="btn big warn">Check Hazards <kbd>H</kbd></button>
+      </div>
+      <form id="ask-form" class="ask">
+        <label for="ask-input">Type a question or command</label>
+        <div class="ask-row">
+          <input id="ask-input" type="text" maxlength="300" autocomplete="off"
+                 placeholder="e.g. how do I read a label better?">
+          <button class="btn" type="submit">Ask</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Camera -->
+    <section class="panel camera" aria-labelledby="h-camera">
+      <h2 id="h-camera">Camera</h2>
+      <div class="viewer">
+        <video id="video" playsinline muted aria-label="Live camera preview"></video>
+        <p id="viewer-empty" class="viewer-empty"><span>Camera is off. Press <b>Start Camera</b> or upload an image.</span></p>
+        <span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span>
+        <span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>
+      </div>
+      <div class="btn-row cam-row">
+        <button id="btn-start" class="btn">Start Camera</button>
+        <button id="btn-stop" class="btn" disabled>Stop Camera</button>
+        <button id="btn-switch" class="btn" disabled title="Needs more than one camera">Switch Camera</button>
+        <button id="btn-capture" class="btn" disabled>Capture Image <kbd>C</kbd></button>
+        <label class="btn file-btn">Upload Image
+          <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp" capture="environment">
+        </label>
+      </div>
+      <p id="camera-msg" class="msg" role="status"></p>
+      <figure id="snap-box" class="snap" hidden>
+        <canvas id="snapshot" role="img" aria-label="Last analysed image with detected objects outlined"></canvas>
+        <figcaption>Last analysed image. Boxes show what the model detected.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Results -->
+    <section class="panel results" aria-labelledby="h-results">
+      <h2 id="h-results">Result <span id="busy" class="busy" hidden>working…</span></h2>
+      <div id="answer" class="answer" aria-live="polite" tabindex="-1">No result yet.</div>
+      <p id="answer-en" class="answer-en" hidden></p>
+
+      <div id="hazards-box" class="block" hidden>
+        <h3>Hazard alerts</h3>
+        <ul id="hazards" class="hazards"></ul>
+      </div>
+
+      <div id="objects-box" class="block" hidden>
+        <h3>Detected objects <small>(from the AI model)</small></h3>
+        <table class="objects">
+          <thead><tr><th>Object</th><th>Confidence</th><th>Position in view</th></tr></thead>
+          <tbody id="objects"></tbody>
+        </table>
+      </div>
+
+      <div id="text-box" class="block" hidden>
+        <h3>Text found in image</h3>
+        <pre id="ocr-text" class="ocr"></pre>
+        <button id="btn-read-aloud" class="btn">Read Aloud</button>
+      </div>
+
+      <div id="guidance-box" class="block guidance" hidden>
+        <h3>General guidance <small>(from the knowledge base, not from the camera)</small></h3>
+        <div id="guidance"></div>
+      </div>
+
+      <details id="trace-box" class="block trace-box" hidden>
+        <summary>How the agents worked on this (<span id="trace-steps"></span>)</summary>
+        <ol id="trace" class="trace"></ol>
+        <h4>Safety checks</h4>
+        <ul id="safety" class="safety"></ul>
+      </details>
+    </section>
+
+    <!-- Voice and settings -->
+    <section class="panel settings" aria-labelledby="h-voice">
+      <h2 id="h-voice">Voice</h2>
+      <div class="btn-row">
+        <button id="btn-voice-start" class="btn">Start Voice Assistant <kbd>V</kbd></button>
+        <button id="btn-voice-stop" class="btn" disabled>Stop Voice Assistant</button>
+        <button id="btn-stop-speaking" class="btn">Stop Speaking <kbd>S</kbd></button>
+      </div>
+      <p id="voice-msg" class="msg" role="status"></p>
+      <p class="hint">Say: “describe the scene”, “read the text”, “any hazards?”, “capture image”, “stop speaking”, “stop listening”.</p>
+      <p class="hint" lang="te">తెలుగులో: “దృశ్యాన్ని వివరించు”, “అక్షరాలు చదువు”, “ప్రమాదం ఉందా?”, “ఫోటో తీయి”, “ఆపు”, “వినడం ఆపు”.</p>
+
+      <h2 class="h-settings">Settings</h2>
+      <div class="lang-row">
+        <label for="sel-lang">Voice language</label>
+        <select id="sel-lang">
+          <option value="en">English</option>
+          <option value="te" lang="te">తెలుగు (Telugu)</option>
+        </select>
+        <p id="voice-name" class="hint" role="status"></p>
+      </div>
+      <div class="toggles">
+        <label class="switch"><input id="tg-contrast" type="checkbox"> High contrast</label>
+        <label class="switch"><input id="tg-audio" type="checkbox" checked> Speak results aloud</label>
+        <button id="btn-clear" class="btn subtle">Clear Results</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    Images are processed on this computer only. Max upload {{ max_mb }} MB (JPG, PNG, WEBP).
+    Shortcuts: D describe · R read · H hazards · C capture · S stop speaking · V voice.
+    <a href="{{ url_for('index') }}">About this project</a>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets / local settings
+.env
+
+# Large or private files
+models/*
+!models/.gitkeep
+uploads/*
+!uploads/.gitkeep
+data/*
+!data/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# partial downloads
+*.part

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Vision Assistant: what's in front of me?</title>
+<meta name="description" content="A local, CPU-only camera assistant for blind and low-vision people. It names objects, reads text, warns about hazards, and answers in English or Telugu.">
+<meta name="theme-color" content="#0E100F">
+<link rel="icon" href="{{ url_for('static', filename='assets/logo.svg') }}" type="image/svg+xml">
+<link rel="preload" as="image" href="{{ url_for('static', filename='landing/img/blur.webp') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='landing/scrollcraft.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='landing/landing.css') }}">
+</head>
+<body class="lp">
+
+<a class="skip" href="{{ url_for('app_page') }}">Open the assistant</a>
+
+<header class="bar">
+  <a class="bar__mark" href="{{ url_for('index') }}" aria-label="Smart Vision, home">
+    <img src="{{ url_for('static', filename='assets/logo.svg') }}" alt="" width="28" height="28">
+    <span>Smart Vision</span>
+  </a>
+  <nav class="route" aria-label="Waypoints on this page">
+    <ol>
+      <li><button type="button" data-leg="0" aria-current="step"><span class="route__stop" aria-hidden="true"></span><span class="route__name">Blur</span></button></li>
+      <li><button type="button" data-leg="1"><span class="route__stop" aria-hidden="true"></span><span class="route__name">Objects</span></button></li>
+      <li><button type="button" data-leg="2"><span class="route__stop" aria-hidden="true"></span><span class="route__name">Caution</span></button></li>
+      <li><button type="button" data-leg="3"><span class="route__stop" aria-hidden="true"></span><span class="route__name">Text</span></button></li>
+      <li><button type="button" data-leg="4"><span class="route__stop" aria-hidden="true"></span><span class="route__name" lang="te">తెలుగు</span></button></li>
+      <li><button type="button" data-leg="5"><span class="route__stop" aria-hidden="true"></span><span class="route__name">Start</span></button></li>
+    </ol>
+  </nav>
+  <a class="bar__cta" href="{{ url_for('app_page') }}">Open the assistant</a>
+</header>
+
+<main data-sc-mode="worldflight" data-sc-seam="0.16">
+
+  <!-- The world: one street, one camera. Every frame is tests/assets/bus.jpg with a grade. -->
+  <div data-sc-world aria-hidden="true">
+    <div data-sc-segment data-sc-w="1.2" data-sc-waypoint="Blur">
+      <div class="amb" style="background-image:url({{ url_for('static', filename='landing/img/blur-amb.webp') }})"></div>
+      <div class="vf"><div class="cam" style="background-image:url({{ url_for('static', filename='landing/img/blur.webp') }})"></div></div>
+    </div>
+    <div data-sc-segment data-sc-w="1.2" data-sc-waypoint="Objects">
+      <div class="amb" style="background-image:url({{ url_for('static', filename='landing/img/sharp-amb.webp') }})"></div>
+      <div class="vf"><div class="cam" style="background-image:url({{ url_for('static', filename='landing/img/sharp.webp') }})"></div></div>
+    </div>
+    <div data-sc-segment data-sc-w="2.2" data-sc-waypoint="Caution">
+      <div class="amb" style="background-image:url({{ url_for('static', filename='landing/img/caution-amb.webp') }})"></div>
+      <div class="vf"><div class="cam" style="background-image:url({{ url_for('static', filename='landing/img/caution.webp') }})"></div></div>
+    </div>
+    <div data-sc-segment data-sc-w="1.1" data-sc-waypoint="Text">
+      <div class="amb" style="background-image:url({{ url_for('static', filename='landing/img/text-amb.webp') }})"></div>
+      <div class="vf"><div class="cam" style="background-image:url({{ url_for('static', filename='landing/img/text.webp') }})"></div></div>
+    </div>
+    <div data-sc-segment data-sc-w="1.1" data-sc-waypoint="Telugu">
+      <div class="amb" style="background-image:url({{ url_for('static', filename='landing/img/telugu-amb.webp') }})"></div>
+      <div class="vf"><div class="cam" style="background-image:url({{ url_for('static', filename='landing/img/telugu.webp') }})"></div></div>
+    </div>
+    <div data-sc-segment data-sc-w="1.2" data-sc-waypoint="Start">
+      <div class="amb" style="background-image:url({{ url_for('static', filename='landing/img/start-amb.webp') }})"></div>
+      <div class="vf"><div class="cam" style="background-image:url({{ url_for('static', filename='landing/img/start.webp') }})"></div></div>
+    </div>
+
+    <!-- What the model found, drawn in the photo's own pixel coordinates (real YOLOX-S and OCR output) -->
+    <div class="hud">
+      <div class="vf">
+        <div class="cam">
+          <svg viewBox="0 0 810 1080" preserveAspectRatio="none">
+            <g class="hud__objs">
+              <rect class="box" pathLength="1" x="17" y="224" width="788" height="512"/>
+              <rect class="box" pathLength="1" x="669" y="386" width="140" height="492"/>
+              <rect class="box" pathLength="1" x="222" y="408" width="124" height="445"/>
+              <rect class="box" pathLength="1" x="47" y="398" width="194" height="495"/>
+              <rect class="box box--unsure" x="0" y="553" width="63" height="327"/>
+            </g>
+            <g class="hud__tags">
+              <g transform="translate(17 190)"><rect width="122" height="32"/><text x="10" y="23">bus 0.94</text></g>
+              <g transform="translate(669 352)"><rect width="140" height="32"/><text x="10" y="23">person 0.91</text></g>
+              <g transform="translate(222 374)"><rect width="140" height="32"/><text x="10" y="23">person 0.89</text></g>
+              <g transform="translate(47 340)"><rect width="140" height="32"/><text x="10" y="23">person 0.89</text></g>
+              <g class="tag--unsure" transform="translate(4 886)"><rect width="246" height="32"/><text x="10" y="23">person 0.54 · possibly</text></g>
+            </g>
+            <rect class="hud__hush" x="0" y="0" width="810" height="1080"/>
+            <g class="hud__caution">
+              <rect class="box box--hazard" pathLength="1" x="17" y="224" width="788" height="512"/>
+              <g transform="translate(20 227)"><rect width="318" height="36"/><text x="12" y="26">CAUTION · bus · ahead</text></g>
+            </g>
+            <g class="hud__ocr">
+              <rect class="box" pathLength="1" x="344" y="546" width="276" height="38"/>
+              <rect class="box" pathLength="1" x="554" y="571" width="129" height="50"/>
+              <rect class="box" pathLength="1" x="630" y="427" width="116" height="34"/>
+              <g transform="translate(344 512)"><rect width="170" height="30"/><text x="9" y="22">“10 cero” 0.98</text></g>
+              <g transform="translate(554 627)"><rect width="192" height="30"/><text x="9" y="22">“emisiones” 0.99</text></g>
+              <g transform="translate(384 427)"><rect width="242" height="30"/><text x="9" y="22">“elecricamEMTe” 0.93</text></g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy layer: every word here is real markup -->
+  <div data-sc-world-copy>
+    <div class="sc-world__scrim scrim-m"></div>
+
+    <section class="copy copy--hero" data-sc-copy data-sc-window="hero">
+      <h1>What’s in front <br>of&nbsp;me?</h1>
+      <p class="lede">A camera assistant for blind and low-vision people. It runs on your computer and says only what it sees.</p>
+    </section>
+
+    <section class="copy" data-sc-copy data-sc-window="0.14 0.30">
+      <h2>It names what is&nbsp;there.</h2>
+      <p>A bus and four people, each with how sure the model is. The fourth person scored 0.54, so the assistant says “possibly”.</p>
+    </section>
+
+    <section class="copy copy--peak" data-sc-copy data-sc-window="0.35 0.57 0.22 0.2">
+      <h2>Caution comes first.</h2>
+      <blockquote class="said said--hazard"><p><span class="haz">Caution:</span> a bus appears close in the camera view, ahead.</p></blockquote>
+      <p>Every answer leads with the hazard and ends with: “Please confirm with your cane, guide dog or another person.”</p>
+      <p class="you">Close your eyes. This is what you would hear. <span class="you__hint">Hold <kbd>Space</kbd>, or press the button below.</span></p>
+    </section>
+
+    <section class="copy" data-sc-copy data-sc-window="0.59 0.71">
+      <h2>It says what it couldn’t&nbsp;read.</h2>
+      <p>On the bus it read “10 cero” and “emisiones”, plus one garbled word. It skipped two smudged pieces and said so. It never states a distance in metres.</p>
+    </section>
+
+    <section class="copy copy--te" data-sc-copy data-sc-window="0.725 0.865">
+      <p class="said said--te" lang="te">జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో దగ్గరగా ఉన్నట్లు కనిపిస్తోంది.</p>
+      <p>The same warning in Telugu, built from the same detections. Not machine translation.</p>
+    </section>
+
+    <section class="copy copy--end" data-sc-copy data-sc-window="finale">
+      <h2>Point it at your street.</h2>
+      <p>Everything runs on this computer, and images stay on it. It is an aid, not a replacement for a white cane, guide dog, or human help.</p>
+    </section>
+
+    <div class="shutter" data-sc-copy data-sc-window="finale">
+      <a class="plate" href="{{ url_for('app_page') }}">Open the assistant</a>
+    </div>
+  </div>
+
+  <div data-sc-spacer aria-hidden="true"></div>
+</main>
+
+<!-- Nearest plane: the viewfinder brackets -->
+<div class="frame" aria-hidden="true">
+  <div class="vf"><div class="brk"><i></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- Signature: close your eyes, hear the assistant's real answer for this frame -->
+<button class="eyes" type="button" aria-pressed="false" aria-describedby="eyes-hint">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M2 10c2.6 3.4 6 5 10 5s7.4-1.6 10-5M5.5 13.4 4 16M9.3 14.7 8.6 17.6M14.7 14.7l.7 2.9M18.5 13.4 20 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  <span>Close your eyes</span>
+</button>
+<p class="eyes__hint" id="eyes-hint">Hold <kbd>Space</kbd> to hear this frame.</p>
+
+<div class="dark" hidden>
+  <p class="dark__where"></p>
+  <p class="dark__said"></p>
+  <p class="dark__note"></p>
+</div>
+
+<div class="sc-grain" aria-hidden="true"></div>
+
+<script src="{{ url_for('static', filename='landing/scrollcraft.js') }}"></script>
+<script src="{{ url_for('static', filename='landing/landing.js') }}"></script>
+</body>
+</html>

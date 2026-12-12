@@ -1,0 +1,331 @@
+/* Sightline: landing page for the Smart Vision Assistant.
+   Theme = scrollcraft tokens. Geometry of the camera frame lives in --vf-* so
+   every leg, the detection layer and the brackets share one ruler. */
+
+:root {
+  --sc-canvas: #0E100F;  --sc-surface: #181B19;
+  --sc-ink: #F2EFE6;     --sc-ink-soft: #A9AFA6;
+  --sc-accent: #FFD21F;  --sc-accent-ink: #121410;
+  --hazard: #FF5A4E;
+  --sc-font-display: "Bahnschrift", "DIN Alternate", "Arial Narrow", system-ui, sans-serif;
+  --sc-font-text: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-te: "Nirmala UI", "Noto Sans Telugu", "Gautami", sans-serif;
+  --sc-shadow-color: 150 10% 3%;
+
+  /* the camera frame (desktop default; phones override below) */
+  --vf-h: min(82svh, 62vw);
+  --vf-w: calc(var(--vf-h) * 0.75);
+  --vf-right: var(--sc-gutter);
+  --vf-top: calc((100svh - var(--vf-h)) / 2 + 1.5rem);
+  --bar-h: 4.25rem;
+
+  /* written by landing.js every frame */
+  --cam-x: 0px; --cam-y: 0px; --cam-s: 1;
+  --amb-x: 0px; --amb-y: 0px;
+  --vf-s: 1; --br-s: 1; --route-p: 0;
+}
+
+html { background: var(--sc-canvas); }
+body.lp {
+  margin: 0;
+  background: var(--sc-canvas);
+  color: var(--sc-ink);
+  font-family: var(--sc-font-text);
+  font-size: var(--sc-t-base);
+  line-height: var(--sc-leading-body);
+  letter-spacing: 0.005em;
+  -webkit-font-smoothing: antialiased;
+}
+[lang="te"] { font-family: var(--font-te); letter-spacing: 0; }
+
+/* ---------- skip link ---------- */
+.skip {
+  position: absolute; left: var(--sc-gutter); top: -4rem; z-index: 100;
+  padding: var(--sc-3) var(--sc-4);
+  background: var(--sc-accent); color: var(--sc-accent-ink);
+  font-weight: 700; text-decoration: none; border-radius: var(--sc-r-sm);
+}
+.skip:focus { top: var(--sc-3); }
+
+/* ---------- top bar: wordmark, route map, one CTA ---------- */
+.bar {
+  position: fixed; inset: 0 0 auto 0; z-index: var(--sc-z-chrome);
+  height: var(--bar-h);
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center;
+  gap: var(--sc-6);
+  padding-inline: var(--sc-gutter);
+  background: linear-gradient(to bottom, color-mix(in oklab, var(--sc-canvas) 92%, transparent), transparent);
+}
+.bar__mark {
+  display: inline-flex; align-items: center; gap: var(--sc-2);
+  color: var(--sc-ink); text-decoration: none;
+  font-family: var(--sc-font-display); font-weight: 600; font-size: var(--sc-t-lg);
+  letter-spacing: var(--sc-track-snug);
+}
+.bar__mark img { display: block; width: 28px; height: 28px; }
+.bar__cta {
+  justify-self: end;
+  padding: var(--sc-2) var(--sc-4);
+  border: 1.5px solid var(--sc-accent); border-radius: var(--sc-r-sm);
+  color: var(--sc-accent); text-decoration: none; font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 140ms var(--sc-ease-out), color 140ms var(--sc-ease-out);
+}
+.bar__cta:hover { background: var(--sc-accent); color: var(--sc-accent-ink); }
+.bar__cta:active { transform: translateY(1px); }
+
+/* The route: stops on a line, like a transit map. Clickable. */
+.route { justify-self: center; width: min(40rem, 100%); }
+.route ol {
+  position: relative; list-style: none; margin: 0; padding: 0;
+  display: flex; justify-content: space-between;
+}
+.route ol::before, .route ol::after {
+  content: ""; position: absolute; left: 11px; right: 11px; top: 11px; height: 2px;
+  background: var(--sc-hairline-strong);
+}
+.route ol::after {
+  background: var(--sc-accent);
+  transform-origin: 0 50%; transform: scaleX(var(--route-p));
+}
+.route li { position: relative; z-index: 1; }
+.route button {
+  display: grid; justify-items: center; gap: var(--sc-1);
+  min-width: 24px; min-height: 44px;
+  padding: 0; border: 0; background: none; cursor: pointer;
+  color: var(--sc-ink-soft); font: inherit; font-size: var(--sc-t-xs);
+  letter-spacing: 0.02em;
+}
+.route__stop {
+  width: 14px; height: 14px; margin-top: 5px; border-radius: 50%;
+  background: var(--sc-canvas); border: 2px solid var(--sc-ink-soft);
+  transition: background-color 160ms var(--sc-ease-out), border-color 160ms var(--sc-ease-out), transform 160ms var(--sc-ease-out);
+}
+.route li.is-past .route__stop { background: var(--sc-ink); border-color: var(--sc-ink); }
+.route button[aria-current="step"] { color: var(--sc-ink); }
+.route button[aria-current="step"] .route__stop {
+  background: var(--sc-accent); border-color: var(--sc-accent); transform: scale(1.25);
+}
+.route button:hover { color: var(--sc-ink); }
+.route button:hover .route__stop { border-color: var(--sc-ink); }
+
+/* ---------- the world ---------- */
+.amb {
+  position: absolute; inset: -8%;
+  background-size: cover; background-position: center;
+  transform: translate3d(var(--amb-x), var(--amb-y), 0) scale(1.08);
+}
+.vf {
+  position: absolute;
+  top: var(--vf-top); right: var(--vf-right);
+  width: var(--vf-w); height: var(--vf-h);
+  transform: scale(var(--vf-s)); transform-origin: 50% 0;
+}
+.sc-world .vf { overflow: hidden; border-radius: 4px; box-shadow: var(--sc-e3); }
+.cam {
+  position: absolute; left: 50%; top: 50%;
+  width: max(100%, calc(var(--vf-h) * 0.75));
+  aspect-ratio: 810 / 1080;
+  background-size: 100% 100%;
+  transform: translate(-50%, -50%) translate3d(var(--cam-x), var(--cam-y), 0) scale(var(--cam-s));
+  will-change: transform;
+}
+
+/* detection layer: above every leg, inside the stage */
+.hud { position: absolute; inset: 0; z-index: 130; pointer-events: none; }
+.hud .vf { box-shadow: none; }
+.hud svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hud .box {
+  fill: none; stroke: var(--sc-accent); stroke-width: 3;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1; stroke-dashoffset: 1;
+}
+.hud .box--unsure { stroke-dasharray: 9 7; stroke-dashoffset: 0; stroke: var(--sc-ink); }
+.hud .box--hazard { stroke: var(--hazard); stroke-width: 5; }
+.hud text {
+  font-family: var(--sc-font-display); font-size: 22px; font-weight: 600;
+  fill: var(--sc-accent-ink);
+}
+.hud g > rect { fill: var(--sc-accent); }
+.hud .tag--unsure > rect { fill: var(--sc-ink); }
+.hud__caution g > rect { fill: var(--hazard); }
+.hud__caution text { fill: #fff; font-size: 24px; letter-spacing: 0.04em; }
+.hud__hush { fill: #050606; opacity: 0; }
+.hud__objs, .hud__tags, .hud__caution, .hud__ocr { opacity: 0; }
+
+/* nearest plane: viewfinder corner brackets */
+.frame { position: fixed; inset: 0; z-index: 25; pointer-events: none; }
+.brk { position: absolute; inset: -14px; transform: scale(var(--br-s)); }
+.brk i { position: absolute; width: 44px; height: 44px; border: 0 solid var(--sc-ink); }
+.brk i:nth-child(1) { left: 0; top: 0; border-left-width: 3px; border-top-width: 3px; }
+.brk i:nth-child(2) { right: 0; top: 0; border-right-width: 3px; border-top-width: 3px; }
+.brk i:nth-child(3) { left: 0; bottom: 0; border-left-width: 3px; border-bottom-width: 3px; }
+.brk i:nth-child(4) { right: 0; bottom: 0; border-right-width: 3px; border-bottom-width: 3px; }
+
+/* ---------- copy ---------- */
+.copy {
+  position: absolute;
+  left: var(--sc-gutter); top: 50%; translate: 0 -46%;
+  width: min(33rem, calc(100vw - var(--vf-w) - var(--vf-right) - var(--sc-gutter) - 4rem));
+}
+.copy h1, .copy h2 {
+  margin: 0 0 var(--sc-4);
+  font-family: var(--sc-font-display); font-weight: 700;
+  line-height: var(--sc-leading-tight); letter-spacing: var(--sc-track-snug);
+  text-wrap: balance;
+}
+.copy h2 { font-size: var(--sc-t-2xl); }
+.copy p { margin: 0 0 var(--sc-4); max-width: var(--sc-measure); text-wrap: pretty; color: var(--sc-ink); }
+.copy p + p { color: var(--sc-ink-soft); }
+
+/* hero: the headline crosses the frame's edge, under the brackets */
+.copy--hero {
+  width: calc(100vw - var(--vf-w) - var(--vf-right) - var(--sc-gutter) + 7rem);
+  max-width: 62rem;
+}
+.copy--hero h1 {
+  font-size: var(--sc-t-4xl); line-height: var(--sc-leading-none);
+  letter-spacing: var(--sc-track-tight);
+  margin-bottom: var(--sc-6);
+  text-wrap: nowrap;
+  text-shadow: 0 2px 24px hsl(var(--sc-shadow-color) / 0.55);
+}
+.copy--hero .lede { font-size: var(--sc-t-lg); max-width: 30ch; color: var(--sc-ink); line-height: 1.45; }
+
+/* the peak */
+.copy--peak h2 { font-size: var(--sc-t-xl); color: var(--sc-ink-soft); margin-bottom: var(--sc-3); }
+.said { margin: 0 0 var(--sc-5); }
+.said p { margin: 0; }
+.said--hazard {
+  font-family: var(--sc-font-display); font-weight: 700;
+  font-size: var(--sc-t-2xl); line-height: var(--sc-leading-tight);
+  letter-spacing: var(--sc-track-snug); text-wrap: balance;
+  color: var(--sc-ink);
+}
+.said--hazard .haz { color: var(--hazard); }
+.you {
+  margin-top: var(--sc-6) !important;
+  font-family: var(--sc-font-display); font-size: var(--sc-t-lg); font-weight: 600;
+  color: var(--sc-accent) !important;
+}
+.you__hint { display: block; margin-top: var(--sc-1); font-family: var(--sc-font-text); font-size: var(--sc-t-sm); font-weight: 400; color: var(--sc-ink-soft); }
+kbd {
+  display: inline-block; padding: 0 0.4em; border: 1px solid var(--sc-hairline-strong);
+  border-bottom-width: 2px; border-radius: 4px;
+  font-family: var(--sc-font-text); font-size: 0.9em; color: var(--sc-ink);
+}
+
+/* Telugu */
+.said--te {
+  font-size: clamp(1.7rem, 1.2rem + 1.5vw, 2.6rem) !important; line-height: 1.45; font-weight: 700;
+  color: var(--sc-ink) !important; text-wrap: balance;
+}
+
+/* the close: the CTA plate sits where the camera's shutter would */
+.copy--end h2 { font-size: var(--sc-t-3xl); line-height: var(--sc-leading-none); letter-spacing: var(--sc-track-tight); }
+.shutter {
+  position: absolute;
+  right: calc(var(--vf-right) + var(--vf-w) / 2);
+  top: calc(var(--vf-top) + var(--vf-h) * 0.8 + 1.5rem);
+  translate: 50% 0;
+}
+.plate {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 3.5rem; padding: 0 var(--sc-6);
+  background: var(--sc-accent); color: var(--sc-accent-ink);
+  font-family: var(--sc-font-display); font-weight: 700; font-size: var(--sc-t-lg);
+  text-decoration: none; white-space: nowrap;
+  border-radius: var(--sc-r-sm);
+  box-shadow: var(--sc-e2), inset 0 1px 0 rgb(255 255 255 / 0.35);
+  transition: transform 140ms var(--sc-ease-out), box-shadow 140ms var(--sc-ease-out);
+}
+.plate:hover { box-shadow: var(--sc-e3), inset 0 1px 0 rgb(255 255 255 / 0.35); }
+.plate:active { transform: scale(0.97); }
+
+/* ---------- signature: close your eyes ---------- */
+.eyes {
+  position: fixed; left: var(--sc-gutter); bottom: var(--sc-6); z-index: var(--sc-z-chrome);
+  display: inline-flex; align-items: center; gap: var(--sc-3);
+  min-height: 3rem; padding: 0 var(--sc-5);
+  border: 1.5px solid var(--sc-ink); border-radius: var(--sc-r-sm);
+  background: color-mix(in oklab, var(--sc-canvas) 82%, transparent);
+  color: var(--sc-ink); font: inherit; font-weight: 600; cursor: pointer;
+  transition: background-color 140ms var(--sc-ease-out), color 140ms var(--sc-ease-out), transform 120ms var(--sc-ease-out);
+}
+.eyes:hover { background: var(--sc-ink); color: var(--sc-canvas); }
+.eyes:active { transform: translateY(1px); }
+.eyes[aria-pressed="true"] { background: var(--sc-accent); border-color: var(--sc-accent); color: var(--sc-accent-ink); z-index: 90; }
+.eyes__hint {
+  position: fixed; left: calc(var(--sc-gutter) + 15.5rem); bottom: calc(var(--sc-6) + 0.7rem); z-index: var(--sc-z-chrome);
+  margin: 0; font-size: var(--sc-t-sm); color: var(--sc-ink-soft);
+}
+
+.dark {
+  position: fixed; inset: 0; z-index: 80;
+  display: grid; align-content: center; gap: var(--sc-5);
+  padding: var(--sc-9) var(--sc-gutter);
+  background: #070807;
+  opacity: 0; transition: opacity 360ms var(--sc-ease-out);
+}
+.dark.is-on { opacity: 1; }
+.dark[hidden] { display: none; }
+.dark p { margin: 0 auto; width: min(100%, 54rem); }
+.dark__where { font-size: var(--sc-t-sm); letter-spacing: 0.12em; text-transform: uppercase; color: var(--sc-ink-soft); }
+.dark__said {
+  font-family: var(--sc-font-display); font-weight: 600;
+  font-size: var(--sc-t-2xl); line-height: 1.22; letter-spacing: var(--sc-track-snug);
+  color: var(--sc-ink); text-wrap: pretty;
+}
+.dark__said[lang="te"] { font-family: var(--font-te); line-height: 1.45; }
+.dark__note { font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
+
+/* ---------- focus ---------- */
+:focus-visible { outline: 3px solid var(--sc-accent); outline-offset: 3px; border-radius: 4px; }
+
+/* ---------- phones and narrow windows: the frame becomes the whole screen ---------- */
+@media (max-width: 899px) {
+  /* Phones get their own composition: the whole photo in a framed camera window
+     under the bar, copy on plain ground below it. A full-screen cover crop would
+     cut the bus and most detections out of the frame. */
+  :root {
+    --bar-h: 3.5rem;
+    --vf-w: min(calc(100vw - 2 * var(--sc-gutter)), calc(50svh * 0.75));
+    --vf-h: calc(var(--vf-w) / 0.75);
+    --vf-right: calc((100vw - var(--vf-w)) / 2);
+    --vf-top: calc(var(--bar-h) + 0.75rem);
+  }
+  .amb { opacity: 0.6; }
+  .bar { grid-template-columns: auto 1fr; gap: var(--sc-4); }
+  .bar__cta { display: none; }
+  .route__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .route button[aria-current="step"] .route__name {
+    position: absolute; top: 30px; left: 50%; translate: -50% 0; width: auto; height: auto;
+    overflow: visible; clip-path: none; white-space: nowrap; color: var(--sc-ink);
+  }
+  .brk { inset: -10px; }
+  .brk i { width: 28px; height: 28px; }
+  .copy, .copy--hero {
+    left: var(--sc-gutter); right: var(--sc-gutter); width: auto; max-width: none;
+    top: calc(var(--vf-top) + var(--vf-h) + 1.75rem); bottom: auto; translate: none;
+  }
+  .copy h1, .copy h2 { margin-bottom: var(--sc-2); }
+  .copy p { margin-bottom: var(--sc-2); font-size: var(--sc-t-sm); }
+  .copy--hero h1 { font-size: var(--sc-t-2xl); text-wrap: balance; margin-bottom: var(--sc-3); }
+  .copy--hero .lede { font-size: var(--sc-t-base); }
+  .copy h2 { font-size: var(--sc-t-lg); }
+  .copy--peak h2 { font-size: var(--sc-t-sm); }
+  .said { margin-bottom: var(--sc-2); }
+  .said--hazard { font-size: var(--sc-t-lg); }
+  .said--te { font-size: var(--sc-t-lg) !important; }
+  .you { margin-top: var(--sc-3) !important; font-size: var(--sc-t-base); }
+  .copy--end { top: calc(var(--vf-top) + var(--vf-h) * 0.8 + 1.5rem); }
+  .copy--end h2 { font-size: var(--sc-t-xl); }
+  .shutter { right: 50%; top: auto; bottom: 5.25rem; }
+  .eyes { left: var(--sc-gutter); right: var(--sc-gutter); bottom: var(--sc-4); justify-content: center; }
+  .eyes__hint, .you__hint { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dark { transition: none; }
+  .route__stop { transition: none; }
+}

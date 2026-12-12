@@ -1,0 +1,27 @@
+# Smart Vision Assistant - Python dependencies (Python 3.11, CPU only)
+# Install:  .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+# Tested versions (2026-12-11) are noted on the right. Total venv size is about 340 MB.
+
+# --- Web backend ---
+flask>=3.0                       # tested 3.1.3
+pydantic>=2.6                    # tested 2.14.4
+
+# --- Image handling ---
+numpy>=1.26,<2.3                 # tested 2.2.6
+opencv-python-headless>=4.9      # tested 5.1.0.95 (rapidocr also pulls in opencv-python; both coexist)
+
+# --- Inference runtime (object detection + OCR) ---
+onnxruntime>=1.17                # tested 1.32.0
+
+# --- OCR (models bundled in the package, ~15 MB) ---
+rapidocr-onnxruntime>=1.3        # tested 1.4.4
+
+# --- Testing ---
+pytest>=8.0                      # tested 9.2.0
+
+# Not needed (deliberately avoided to keep it light):
+#   torch / ultralytics           the detector runs as ONNX, no PyTorch
+#   chromadb / sentence-transformers  BM25 retrieval is enough for the small knowledge base
+#
+# The detection model is not a pip package. Download it with:
+#   .\.venv\Scripts\python.exe scripts\download_model.py

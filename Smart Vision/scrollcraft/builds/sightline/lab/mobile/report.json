@@ -1,0 +1,3159 @@
+{
+  "doc": {
+    "height": 7596,
+    "vh": 844,
+    "acts": [],
+    "world": {
+      "seam": 0.16,
+      "segs": [
+        {
+          "w": 1.2,
+          "linger": 0,
+          "label": "Blur"
+        },
+        {
+          "w": 1.2,
+          "linger": 0,
+          "label": "Objects"
+        },
+        {
+          "w": 2.2,
+          "linger": 0,
+          "label": "Caution"
+        },
+        {
+          "w": 1.1,
+          "linger": 0,
+          "label": "Text"
+        },
+        {
+          "w": 1.1,
+          "linger": 0,
+          "label": "Telugu"
+        },
+        {
+          "w": 1.2,
+          "linger": 0,
+          "label": "Start"
+        }
+      ]
+    }
+  },
+  "report": [
+    {
+      "i": 0,
+      "y": 0,
+      "pct": 0,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "What’s in front of me? A camera assistan",
+          "dir": "light-on-dark",
+          "worst": 12.58,
+          "mean": 14.54
+        }
+      ],
+      "cues": [
+        {
+          "t": "What’s in front of me? A camera assistant for ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 0,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 1,
+      "y": 20,
+      "pct": 0,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "What’s in front of me? A camera assistan",
+          "dir": "light-on-dark",
+          "worst": 12.74,
+          "mean": 14.56
+        }
+      ],
+      "cues": [
+        {
+          "t": "What’s in front of me? A camera assistant for ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 0,
+      "segp": 0.0197,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 2,
+      "y": 344,
+      "pct": 5,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "What’s in front of me? A camera assistant for ",
+          "o": 0.78
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 0,
+      "segp": 0.3397,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 3,
+      "y": 668,
+      "pct": 10,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 0,
+      "segp": 0.6596,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 4,
+      "y": 945,
+      "pct": 14,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 0,
+      "segp": 0.9331,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 5,
+      "y": 986,
+      "pct": 15,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "It names what is there. A bus and four people,",
+          "o": 0.04
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0.218,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 1,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 6,
+      "y": 993,
+      "pct": 15,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "It names what is there. A bus and four people,",
+          "o": 0.06
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0.286,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 1,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 7,
+      "y": 1033,
+      "pct": 15,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "It names what is there. A bus and four people,",
+          "o": 0.18
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0.718,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 1,
+      "segp": 0.0199,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 8,
+      "y": 1040,
+      "pct": 15,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "It names what is there. A bus and four people,",
+          "o": 0.21
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0.786,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 1,
+      "segp": 0.0269,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 9,
+      "y": 1080,
+      "pct": 16,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "It names what is there. A bus and four people,",
+          "o": 0.38
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 1,
+      "segp": 0.0664,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 10,
+      "y": 1357,
+      "pct": 20,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "It names what is there. A bus and four p",
+          "dir": "light-on-dark",
+          "worst": 9.49,
+          "mean": 13.82
+        }
+      ],
+      "cues": [
+        {
+          "t": "It names what is there. A bus and four people,",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 1,
+      "segp": 0.3398,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 11,
+      "y": 1681,
+      "pct": 25,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "It names what is there. A bus and four p",
+          "dir": "light-on-dark",
+          "worst": 9.49,
+          "mean": 14.11
+        }
+      ],
+      "cues": [
+        {
+          "t": "It names what is there. A bus and four people,",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 1,
+      "segp": 0.6598,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 12,
+      "y": 1958,
+      "pct": 29,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "It names what is there. A bus and four people,",
+          "o": 0.11
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 1,
+      "segp": 0.9333,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 13,
+      "y": 1999,
+      "pct": 30,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0.22,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 2,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 14,
+      "y": 2005,
+      "pct": 30,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0.278,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 2,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 15,
+      "y": 2053,
+      "pct": 30,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0.788,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 2,
+      "segp": 0.0148,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 16,
+      "y": 2063,
+      "pct": 31,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0.873,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 2,
+      "segp": 0.0201,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 17,
+      "y": 2093,
+      "pct": 31,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 2,
+      "segp": 0.0363,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 18,
+      "y": 2657,
+      "pct": 39,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Caution comes first. Caution: a bus appe",
+          "dir": "light-on-dark",
+          "worst": 12.64,
+          "mean": 15.52
+        }
+      ],
+      "cues": [
+        {
+          "t": "Caution comes first. Caution: a bus appears cl",
+          "o": 0.97
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 2,
+      "segp": 0.34,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 19,
+      "y": 3251,
+      "pct": 48,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Caution comes first. Caution: a bus appe",
+          "dir": "light-on-dark",
+          "worst": 12.77,
+          "mean": 15.47
+        }
+      ],
+      "cues": [
+        {
+          "t": "Caution comes first. Caution: a bus appears cl",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 2,
+      "segp": 0.66,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 20,
+      "y": 3815,
+      "pct": 57,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "Caution comes first. Caution: a bus appears cl",
+          "o": 0.04
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 3,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 21,
+      "y": 3845,
+      "pct": 57,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0.127,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 3,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 22,
+      "y": 3855,
+      "pct": 57,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0.212,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 3,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 23,
+      "y": 3901,
+      "pct": 58,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0.701,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 3,
+      "segp": 0.02,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 24,
+      "y": 3909,
+      "pct": 58,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0.78,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 3,
+      "segp": 0.0287,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 25,
+      "y": 3950,
+      "pct": 59,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 3,
+      "segp": 0.0728,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 26,
+      "y": 4198,
+      "pct": 62,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "It says what it couldn’t read. On the bu",
+          "dir": "light-on-dark",
+          "worst": 14,
+          "mean": 15.78
+        }
+      ],
+      "cues": [
+        {
+          "t": "It says what it couldn’t read. On the bus it r",
+          "o": 0.96
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 3,
+      "segp": 0.3399,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 27,
+      "y": 4495,
+      "pct": 67,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "It says what it couldn’t read. On the bu",
+          "dir": "light-on-dark",
+          "worst": 14,
+          "mean": 15.98
+        }
+      ],
+      "cues": [
+        {
+          "t": "It says what it couldn’t read. On the bus it r",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 3,
+      "segp": 0.6598,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 28,
+      "y": 4743,
+      "pct": 70,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "It says what it couldn’t read. On the bus it r",
+          "o": 0.11
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 3,
+      "segp": 0.927,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 29,
+      "y": 4784,
+      "pct": 71,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0.218,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 4,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 30,
+      "y": 4792,
+      "pct": 71,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0.297,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 4,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 31,
+      "y": 4829,
+      "pct": 72,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0.697,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 4,
+      "segp": 0.0196,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 32,
+      "y": 4838,
+      "pct": 72,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0.786,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 4,
+      "segp": 0.0293,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 33,
+      "y": 4878,
+      "pct": 72,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 4,
+      "segp": 0.0724,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 34,
+      "y": 5126,
+      "pct": 76,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో",
+          "dir": "light-on-dark",
+          "worst": 10.2,
+          "mean": 12.61
+        }
+      ],
+      "cues": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో దగ్గర",
+          "o": 0.91
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 4,
+      "segp": 0.3395,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 35,
+      "y": 5424,
+      "pct": 80,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో",
+          "dir": "light-on-dark",
+          "worst": 10.27,
+          "mean": 12.9
+        }
+      ],
+      "cues": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో దగ్గర",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 4,
+      "segp": 0.6605,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 36,
+      "y": 5672,
+      "pct": 84,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో దగ్గర",
+          "o": 0.64
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 37,
+      "y": 5712,
+      "pct": 85,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో దగ్గర",
+          "o": 0.43
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0.214,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 38,
+      "y": 5721,
+      "pct": 85,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో దగ్గర",
+          "o": 0.38
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0.303,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 0,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 39,
+      "y": 5759,
+      "pct": 85,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో దగ్గర",
+          "o": 0.2
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0.714,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 0.0195,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 40,
+      "y": 5766,
+      "pct": 85,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో దగ్గర",
+          "o": 0.17
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 1,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 0.782,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 0.0265,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 41,
+      "y": 5807,
+      "pct": 86,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "జాగ్రత్త: ముందు ఒక బస్సు కెమెరా దృశ్యంలో దగ్గర",
+          "o": 0.04
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 1,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 0.0669,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 42,
+      "y": 6084,
+      "pct": 90,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 1,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 0.3404,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 43,
+      "y": 6408,
+      "pct": 95,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Point it at your street. Everything runs",
+          "dir": "light-on-dark",
+          "worst": 14.82,
+          "mean": 16.13
+        },
+        {
+          "t": "Open the assistant",
+          "dir": "light-on-dark",
+          "worst": 13.59,
+          "mean": 14.43
+        }
+      ],
+      "cues": [
+        {
+          "t": "Point it at your street. Everything runs on th",
+          "o": 0.89
+        },
+        {
+          "t": "Open the assistant",
+          "o": 0.89
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 1,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 0.6603,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 44,
+      "y": 6732,
+      "pct": 100,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Point it at your street. Everything runs",
+          "dir": "light-on-dark",
+          "worst": 14.97,
+          "mean": 16.16
+        },
+        {
+          "t": "Open the assistant",
+          "dir": "light-on-dark",
+          "worst": 13.59,
+          "mean": 14.23
+        }
+      ],
+      "cues": [
+        {
+          "t": "Point it at your street. Everything runs on th",
+          "o": 1
+        },
+        {
+          "t": "Open the assistant",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 1,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 0.9803,
+      "bg": "#0E100F"
+    },
+    {
+      "i": 45,
+      "y": 6752,
+      "pct": 100,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Point it at your street. Everything runs",
+          "dir": "light-on-dark",
+          "worst": 14.97,
+          "mean": 16.16
+        },
+        {
+          "t": "Open the assistant",
+          "dir": "light-on-dark",
+          "worst": 13.59,
+          "mean": 14.21
+        }
+      ],
+      "cues": [
+        {
+          "t": "Point it at your street. Everything runs on th",
+          "o": 1
+        },
+        {
+          "t": "Open the assistant",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "-",
+      "stages": [],
+      "segs": [
+        {
+          "i": 0,
+          "label": "Blur",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 1,
+          "label": "Objects",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 2,
+          "label": "Caution",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 3,
+          "label": "Text",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 4,
+          "label": "Telugu",
+          "op": 0,
+          "painted": false,
+          "t": null
+        },
+        {
+          "i": 5,
+          "label": "Start",
+          "op": 1,
+          "painted": false,
+          "t": null
+        }
+      ],
+      "custom": [],
+      "customHold": false,
+      "seg": 5,
+      "segp": 1,
+      "bg": "#0E100F"
+    }
+  ],
+  "consoleErrors": [],
+  "failed": []
+}
