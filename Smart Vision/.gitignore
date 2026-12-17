@@ -15,6 +15,7 @@ venv/
 # Large or private files
 models/*
 !models/.gitkeep
+!models/Yolox_s.onnx
 uploads/*
 !uploads/.gitkeep
 data/*
